@@ -35,3 +35,19 @@ section{margin:34px 0}
 .contact .btn{margin-top:22px}
 footer{text-align:center;padding:28px;color:var(--muted);border-top:1px solid rgba(181,55,242,.3)}
 @media(max-width:640px){.nav{align-items:flex-start;flex-direction:column}.nav nav{gap:14px}.card{padding:24px}}
+.apps-hero{min-height:76vh}
+.apps-title{font-size:clamp(52px,11vw,130px)!important}
+.stats{display:flex;gap:18px;flex-wrap:wrap;justify-content:center;margin-top:42px}
+.stats div{min-width:170px;padding:18px;border:1px solid rgba(0,212,255,.3);border-radius:18px;background:rgba(20,16,60,.65)}
+.stats strong{display:block;font-size:24px;color:#fff;text-shadow:0 0 14px var(--blue)}
+.stats span{color:var(--muted);font-size:14px}
+.search-box{max-width:620px;margin:0 auto 18px}
+.search-box input{width:100%;padding:16px 20px;border-radius:999px;border:1px solid rgba(0,212,255,.45);background:rgba(3,0,20,.75);color:#fff;font-size:17px;outline:none;box-shadow:0 0 22px rgba(0,212,255,.18)}
+.status{text-align:center;color:var(--muted);margin-bottom:22px}
+.app-card{display:flex;flex-direction:column;gap:12px}
+.app-icon{width:72px;height:72px;display:grid;place-items:center;border-radius:20px;font-size:36px;font-weight:900;color:#fff;background:linear-gradient(135deg,var(--blue),var(--purple));box-shadow:0 0 28px rgba(181,55,242,.55)}
+.app-meta{font-size:14px!important;color:var(--blue)!important;font-weight:800}
+.app-file{font-size:14px!important;word-break:break-all}
+.download-btn{text-align:center;margin-top:auto}
+.steps{margin:20px 0 8px 22px;color:var(--muted);line-height:1.9;font-size:17px}
+.buttons.left{justify-content:flex-start}

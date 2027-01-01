@@ -2,6 +2,9 @@
 
 A futuristic blue-purple neon portfolio website for CYBER.
 
+**Developer:** Hayat_cyber  
+**WhatsApp Channel:** https://whatsapp.com/channel/0029Vb9NJnRFHWpuUsyAZV0V
+
 ## Features
 - Bold CYBER hero section
 - About, Skills, Projects and Contact sections

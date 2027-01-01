@@ -16,6 +16,9 @@ main{width:min(1100px,92vw);margin:auto}
 .eyebrow{letter-spacing:4px;text-transform:uppercase;color:var(--blue);font-weight:800}
 .hero h1{font-size:clamp(72px,17vw,190px);line-height:.95;letter-spacing:4px;margin:18px 0;background:linear-gradient(90deg,#fff,var(--blue),var(--purple),#fff);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 26px rgba(0,212,255,.55))}
 .tagline{max-width:680px;font-size:clamp(18px,3vw,26px);color:var(--muted);line-height:1.5}
+.developer{margin-top:18px;color:#fff;letter-spacing:1px}
+.developer strong{color:var(--blue);text-shadow:0 0 14px var(--blue)}
+.btn.whatsapp{border-color:#25d366;box-shadow:0 0 18px rgba(37,211,102,.35)}
 .buttons{display:flex;gap:14px;flex-wrap:wrap;justify-content:center;margin-top:34px}
 .btn{display:inline-block;padding:14px 24px;border:1px solid var(--blue);border-radius:999px;color:#fff;text-decoration:none;font-weight:800;box-shadow:0 0 18px rgba(0,212,255,.25)}
 .btn.primary{background:linear-gradient(90deg,var(--blue),var(--purple));border:0}
